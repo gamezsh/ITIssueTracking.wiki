@@ -1,4 +1,4 @@
-## Generate Angular Bundle 
+## Generate Angular Bundle 
 - Execute command
 ```
 ng build --prod
@@ -10,7 +10,7 @@ ng build --prod
 - Generate JAR from modules **(Build -> Build with Artifacts -> Artifacts -> Generate With Modules)**
 - Check Project Manifest 
 
-Build
+## Build
 Generate Build **(Build -> Build with Artifacts -> Build)**
 ```
 mvn Build
