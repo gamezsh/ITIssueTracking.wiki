@@ -1,5 +1,3 @@
-# ITIssueTracking
-
 ## Description
 
 WebApp that serve as HelpDesk for the tracking of issues / tickets related to IT.
